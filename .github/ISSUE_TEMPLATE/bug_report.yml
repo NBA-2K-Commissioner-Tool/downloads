@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in the app isn't working right.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time. The more detail, the faster I can fix it.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: It's in the name of the file you downloaded, for example 2.37.1.
+      placeholder: 2.37.1
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Computer
+      options:
+        - Windows
+        - Windows on ARM
+        - Mac with Apple silicon
+        - Mac with Intel
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: |
+        1. Went to Teams and opened the Hawks
+        2. Clicked ...
+        3. Expected ..., but ...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or anything else
+      description: Drag screenshots in here. Please don't attach your save file unless I ask for it.
